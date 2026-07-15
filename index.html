@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Annotator for AI</title>
+    <style>
+      :root { color: #172033; background: #f5f7fa; font-family: Inter, "Segoe UI", Arial, sans-serif; }
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      header { border-bottom: 1px solid #d9e0e9; background: #ffffff; }
+      .bar, main { width: min(920px, calc(100% - 40px)); margin: 0 auto; }
+      .bar { display: flex; min-height: 72px; align-items: center; justify-content: space-between; gap: 24px; }
+      .brand { font-size: 18px; font-weight: 750; }
+      a { color: #245ea8; }
+      .privacy { border: 1px solid #ccd6e3; border-radius: 6px; padding: 8px 11px; text-decoration: none; }
+      main { padding: 64px 0 80px; }
+      h1 { margin: 0; max-width: 700px; font-size: 46px; line-height: 1.08; letter-spacing: 0; }
+      .lead { max-width: 720px; margin: 18px 0 42px; color: #556176; font-size: 19px; line-height: 1.6; }
+      section { border-top: 1px solid #d9e0e9; padding: 28px 0; }
+      h2 { margin: 0 0 12px; font-size: 20px; }
+      p, li { font-size: 16px; line-height: 1.65; }
+      ol { margin: 10px 0 0; padding-left: 24px; }
+      code { border-radius: 4px; background: #e8edf4; padding: 2px 5px; }
+      @media (max-width: 640px) { .bar { align-items: flex-start; flex-direction: column; padding: 18px 0; } h1 { font-size: 34px; } }
+    </style>
+  </head>
+  <body>
+    <header><div class="bar"><div class="brand">Annotator for AI</div><a class="privacy" href="privacy.html">Privacy / Конфиденциальность</a></div></header>
+    <main>
+      <h1>Precise UI annotations for AI coding agents</h1>
+      <p class="lead">Select rendered page elements, write visual feedback, and export readable context that preserves DOM references, page identity, screenshots, and optional source pointers.</p>
+      <section>
+        <h2>Basic workflow</h2>
+        <ol>
+          <li>Open the page you want to review.</li>
+          <li>Click the extension icon or press <code>Ctrl+Shift+U</code>.</li>
+          <li>Create a note and add UI references with <code>Shift+Click</code>.</li>
+          <li>Use Export to copy the report into your coding agent.</li>
+        </ol>
+      </section>
+      <section>
+        <h2>Local by design</h2>
+        <p>Notes and settings stay in local Chrome storage. The extension has no server, analytics, advertising, or tracking. See the <a href="privacy.html">full privacy policy</a>.</p>
+      </section>
+      <section>
+        <h2>Support</h2>
+        <p>Use the support contact on the Annotator for AI Chrome Web Store listing.</p>
+      </section>
+    </main>
+  </body>
+</html>
+

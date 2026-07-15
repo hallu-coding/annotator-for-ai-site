@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Annotator for AI - Privacy Policy</title>
+    <style>
+      :root {
+        color: #172033;
+        background: #f5f7fa;
+        font-family: Inter, "Segoe UI", Arial, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      header { border-bottom: 1px solid #d9e0e9; background: #ffffff; }
+      .header-inner, main { width: min(920px, calc(100% - 40px)); margin: 0 auto; }
+      .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; }
+      .brand { font-size: 18px; font-weight: 750; }
+      nav { display: flex; gap: 8px; }
+      nav a { border: 1px solid #ccd6e3; border-radius: 6px; padding: 7px 10px; color: #245ea8; text-decoration: none; }
+      main { padding: 48px 0 72px; }
+      article + article { margin-top: 64px; padding-top: 48px; border-top: 1px solid #d9e0e9; }
+      h1 { margin: 0; font-size: 40px; line-height: 1.1; letter-spacing: 0; }
+      .updated { margin: 10px 0 32px; color: #667085; }
+      h2 { margin: 32px 0 10px; font-size: 20px; letter-spacing: 0; }
+      p, li { font-size: 16px; line-height: 1.65; }
+      p { margin: 10px 0; }
+      ul { margin: 8px 0 0; padding-left: 24px; }
+      code { border-radius: 4px; background: #e8edf4; padding: 2px 5px; }
+      .summary { border-left: 4px solid #2f7ef7; padding: 2px 0 2px 18px; font-size: 18px; }
+      @media (max-width: 640px) {
+        .header-inner { align-items: flex-start; flex-direction: column; padding: 18px 0; }
+        main { padding-top: 36px; }
+        h1 { font-size: 32px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <div class="brand">Annotator for AI</div>
+        <nav aria-label="Language">
+          <a href="#english">English</a>
+          <a href="#russian" lang="ru">Русский</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <article id="english">
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: July 15, 2026</p>
+        <p class="summary">Annotator for AI works locally and does not send annotation data to the developer.</p>
+
+        <h2>What the extension handles</h2>
+        <ul>
+          <li>Page content selected by you: DOM text, selectors, relevant attributes, semantic context, and Photo captures.</li>
+          <li>Page URL, route, title, and viewport size recorded with an annotation or reference.</li>
+          <li>Your notes, optional code examples, and extension settings.</li>
+        </ul>
+
+        <h2>How the data is used</h2>
+        <p>The data is used only to create precise UI annotations and export AI-ready Markdown or JSON. The extension runs on a page only after you activate it from the Chrome toolbar or with its keyboard shortcut.</p>
+        <p>Notes and settings are stored in local Chrome extension storage. Photo captures are saved locally through Chrome Downloads. Export writes to your clipboard only when you request it.</p>
+
+        <h2>Sharing and tracking</h2>
+        <p>The extension does not operate a server and does not transmit annotation data to the developer. It does not sell or share data and contains no advertising, analytics, tracking, or profiling. Data you later paste or upload to another service is controlled by you and is subject to that service's terms.</p>
+
+        <h2>Chrome permissions</h2>
+        <ul>
+          <li><code>activeTab</code> and <code>scripting</code>: inspect and annotate only the page where you explicitly activate the extension.</li>
+          <li><code>storage</code>: keep notes and settings locally.</li>
+          <li><code>downloads</code>: save and, when requested, remove extension-created Photo captures.</li>
+        </ul>
+        <p>The extension does not request persistent access to all websites.</p>
+
+        <h2>Remote code</h2>
+        <p>The extension does not load or execute remote JavaScript or WebAssembly. All executable extension code is included in its Chrome Web Store package.</p>
+
+        <h2>Retention and deletion</h2>
+        <p>Notes and settings remain in local Chrome storage until you delete them, clear extension data, or uninstall the extension. Photo files remain in your Downloads folder until you delete them or use an extension action that removes the associated capture.</p>
+
+        <h2>Limited Use</h2>
+        <p>Use of information received from Chrome extension APIs complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+
+        <h2>Contact</h2>
+        <p>For privacy questions, use the support contact on the Annotator for AI Chrome Web Store listing.</p>
+      </article>
+
+      <article id="russian" lang="ru">
+        <h1>Политика конфиденциальности</h1>
+        <p class="updated">Обновлено: 15 июля 2026 года</p>
+        <p class="summary">Annotator for AI работает локально и не отправляет данные аннотаций разработчику.</p>
+
+        <h2>Какие данные обрабатывает расширение</h2>
+        <ul>
+          <li>Выбранное вами содержимое страницы: DOM-текст, селекторы, значимые атрибуты, семантический контекст и снимки Photo.</li>
+          <li>URL, маршрут, заголовок страницы и размер viewport, сохраненные вместе с аннотацией или ref.</li>
+          <li>Ваши заметки, необязательные примеры кода и настройки расширения.</li>
+        </ul>
+
+        <h2>Как используются данные</h2>
+        <p>Данные нужны только для создания точных UI-аннотаций и экспорта контекста для ИИ в Markdown или JSON. Расширение запускается на странице только после клика по его иконке или нажатия горячей клавиши.</p>
+        <p>Заметки и настройки хранятся локально в хранилище Chrome. Снимки Photo сохраняются локально через Chrome Downloads. Экспорт записывает данные в буфер обмена только по вашей команде.</p>
+
+        <h2>Передача данных и отслеживание</h2>
+        <p>У расширения нет сервера, и оно не передает данные аннотаций разработчику. Оно не продает и не передает данные третьим лицам, не содержит рекламы, аналитики, трекинга или профилирования. Дальнейшая вставка или загрузка экспортированных данных в другой сервис выполняется вами и регулируется условиями этого сервиса.</p>
+
+        <h2>Разрешения Chrome</h2>
+        <ul>
+          <li><code>activeTab</code> и <code>scripting</code>: анализировать и размечать только страницу, на которой вы явно включили расширение.</li>
+          <li><code>storage</code>: локально хранить заметки и настройки.</li>
+          <li><code>downloads</code>: сохранять и по запросу удалять созданные расширением снимки Photo.</li>
+        </ul>
+        <p>Расширение не запрашивает постоянный доступ ко всем сайтам.</p>
+
+        <h2>Удаленный код</h2>
+        <p>Расширение не загружает и не выполняет удаленный JavaScript или WebAssembly. Весь исполняемый код включен в пакет Chrome Web Store.</p>
+
+        <h2>Хранение и удаление</h2>
+        <p>Заметки и настройки остаются в локальном хранилище Chrome, пока вы не удалите их, не очистите данные расширения или не удалите расширение. Файлы Photo остаются в папке загрузок, пока вы не удалите их либо не воспользуетесь действием расширения, удаляющим связанный снимок.</p>
+
+        <h2>Ограниченное использование</h2>
+        <p>Использование информации, полученной через API Chrome, соответствует Chrome Web Store User Data Policy, включая требования Limited Use.</p>
+
+        <h2>Контакты</h2>
+        <p>По вопросам конфиденциальности используйте контакт поддержки в карточке Annotator for AI в Chrome Web Store.</p>
+      </article>
+    </main>
+  </body>
+</html>
+
